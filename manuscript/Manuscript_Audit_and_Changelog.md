@@ -34,7 +34,7 @@ tg_benchmark.py 0ab5d4989463d456; tg_benchmark_v02.py 73a202384062c17c; kg_rate_
 - Restricted words (significant, bias, plateau, replicated, amorphous, crystallisation-absent) appear only in negations; "mean error" used instead of bias.
 
 ## 6. Unresolved issues (details in `MISSING_FILES_AND_DECISIONS.md`)
-1. Author, affiliation, funding, ethics, repository/DOI/licence: placeholders.
+1. Author identity, affiliation and ORCID are supplied in the title metadata; GitHub repository is established and software code is MIT licensed. Additional authors/corresponding author, funding, competing interests, ethics, Zenodo DOIs and data/materials license remain to be confirmed.
 2. Software versions (NumPy/SciPy/pandas, Kaggle libraries), RQ1 hardware, LAMMPS build, MPI/RAM: not recorded in any file; not invented.
 3. References: five papers read only as abstracts; several author lists, titles and volumes incomplete; two arXiv-only references (no journal version verified); literature on chain stiffness vs Tg and on ML for Tg not yet covered.
 4. Option B result is descriptive: Flex20 at 1e-3 only, against each estimator's own large-ensemble reference, not the true Tg; no claim of better ML uncertainty for MD; no combined Flex20/Stiff20 verdict; not a replication.
@@ -43,4 +43,5 @@ tg_benchmark.py 0ab5d4989463d456; tg_benchmark_v02.py 73a202384062c17c; kg_rate_
 7. The main text has 11 figures; Figures 4, 6, 7 could move to the supplement at journal stage.
 
 ## 7. Files
-`Manuscript_Tg_Uncertainty.docx`, `Manuscript_Tg_Uncertainty.md`, `Figure_Table_Inventory.md`, `MISSING_FILES_AND_DECISIONS.md`, `Manuscript_Number_Check.csv`, `tables/`, `figures/`. `_build/` holds working sources and the PDF preview (can be deleted).
+`Manuscript_Tg_Uncertainty.docx`, `Manuscript_Tg_Uncertainty.md`, `Figure_Table_Inventory.md`, `MISSING_FILES_AND_DECISIONS.md`, `Manuscript_Number_Check.csv`, and `figures/`. Separate standalone table CSVs and the `_build/` working directory were not part of the package.
+

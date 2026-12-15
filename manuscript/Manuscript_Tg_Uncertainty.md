@@ -1,6 +1,6 @@
 # Do replica-bootstrap intervals for the glass transition temperature cover the truth? A synthetic benchmark, coarse-grained simulations and a conformal machine-learning extension
 
-*Manuscript draft v1, 2026-12-15. Author names, affiliations, funding and ethics statements: to be completed by the authors (see `MISSING_FILES_AND_DECISIONS.md`).*
+*Manuscript draft v1, 2026-12-15. Author: Morsalin Hossain Dip; Department of Materials and Metallurgical Engineering, Chittagong University of Engineering & Technology; ORCID: [0009-0000-5224-0696](https://orcid.org/0009-0000-5224-0696). Funding, competing interests, ethics, corresponding author and any additional authors require author confirmation.*
 
 ## Abstract
 
@@ -502,7 +502,7 @@ Calibration of the nominal intervals directly on simulated curves with a known r
 
 ## Data and code availability
 
-The raw curve files (`kg_all_curves_four_rates.csv` for Flex20, `kg_all_curves_stiff20_three_rates.csv` (SHA-256 prefix fb9fdce2e8985c4c) for Stiff20, `all_curves_optionB.csv` (c294e9e5224f1f62) for Option B), the analysis scripts (`tg_benchmark.py` 0ab5d4989463d456, `tg_benchmark_v02.py` 73a202384062c17c, `kg_rate_analysis.py` 3a2e7aacb12f4c55, `optionB_design.py` aad34decaba6affb, `optionB_analyze.py` 3750689192af63ab), the frozen ML configuration (448c4171304e7c05) and models, the returned result files of Notebooks 1 and 2, and the analysis plan are held in the authors' project folder. **[To be completed by the authors: the public repository or archive, DOI, licence and the date of deposit; no repository has been created for this draft.]**
+The code and compact results are maintained in the GitHub repository at https://github.com/dip143218/tg-uncertainty-benchmark (currently private; the versioned public release DOI will be added after Zenodo publication). Software source code and scripts are released under the MIT License. Frozen ML models and conformal state, raw Flex20/Stiff20/Option B curves, and LAMMPS logs are excluded from GitHub and are planned for a separate Zenodo dataset record; its DOI, deposit date and reuse license remain pending. The repository currently includes the returned compact Notebook 2 Option B summary and predictions. See `MISSING_FILES_AND_DECISIONS.md` for remaining author confirmations.
 
 ## References
 
@@ -538,3 +538,4 @@ Citations in the text link to the DOI (or arXiv identifier) of each work. All DO
 - **Supplementary figures.** S1 coverage by generator and width; S2 mean error and RMSE against transition width; S3 screening of the 30 Stiff20 runs; S4 exploratory single-run window range; S5 synthetic generators and one illustrative data set.
 - **Supplementary tables.** S1 to S7: RQ1 tables (coverage by N and estimator for all six estimators with Wilson intervals; coverage by condition; coverage without kink-30 [Exploratory]; side of miss; point accuracy by N; v0.1 width sweep; pooled noise check). S8 and S9: single-run window range for Flex20 and Stiff20 [Exploratory]. S10 (planned): full ML metric table (`metrics_long.csv`: all tests, slices, methods). S11 (planned): Option B subset-level results (`subset_results_primary.csv`, `optionB_ml_subset_predictions.csv`). S12 (planned): MD diagnostics D1 to D5. Files S1 to S9 exist in the project folder (`Phase3_RQ1_Methods/tables/`, `Phase8_Research_Completion/working_copies/Supplement_draft_p8.md`); S10 to S12 would be copies of existing output files, not new analyses.
 - **Supplementary text.** Run-environment record, screening limits, Notebook 1 and 2 integrity checks and deviations, hash list of the frozen files.
+

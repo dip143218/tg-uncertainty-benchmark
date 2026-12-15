@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite it. Replace author and affiliation placeholders before publication."
+message: "If you use this repository, please cite it. A versioned archival DOI will be added after Zenodo publication."
 title: "Tg Uncertainty Benchmark"
 type: software
 version: 1.0.0
 license: MIT
 authors:
-  - family-names: "REPLACE_WITH_AUTHOR_FAMILY_NAME"
-    given-names: "REPLACE_WITH_AUTHOR_GIVEN_NAME"
-    affiliation: "REPLACE_WITH_AFFILIATION"
+  - family-names: "Dip"
+    given-names: "Morsalin Hossain"
+    affiliation: "Department of Materials and Metallurgical Engineering, Chittagong University of Engineering & Technology, Chattogram, Bangladesh"
+    orcid: "https://orcid.org/0009-0000-5224-0696"
 repository-code: "https://github.com/dip143218/tg-uncertainty-benchmark"

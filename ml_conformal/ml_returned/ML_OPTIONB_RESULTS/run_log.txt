@@ -1,0 +1,9 @@
+[    2.7s] python 3.13.18 ; numpy 2.1.3 ; pandas 2.3.3 ; sklearn 1.6.1 ; scipy 1.16.3 ; xgboost 3.4.1
+[    4.6s] WARNING: byte hashes differ from the audited manifest for ['conformal_state.npz'] (expected if Notebook 1 was re-run; decided in Cell 2 by the conformal fingerprint)
+[    4.6s] FROZEN_CONFIG.json not found next to the models; config hash not checked
+[    4.7s] all_curves_optionB.csv hash matches FINALIZED.txt (a53ac573a83b3454)
+[    8.5s] 4 models loaded; 16 conformal quantiles recomputed from the saved residuals equal the audited values (max difference 5.55e-17)
+[    8.5s] [Deviation] model files are a re-creation (byte hashes differ: ['conformal_state.npz']); accepted because config hash, best_iteration and all 16 conformal quantiles equal the audited ones
+[    8.6s] Option B curves: 100 runs x 400 points (already one value per 400 temperature points; no folding)
+[    9.7s] 600 subsets built (N = 3, 5, 10; 200 each)
+[   10.5s] ML applied once; summary written
