@@ -42,7 +42,7 @@ Dataset DOI: to be added after publishing the separate Zenodo dataset record and
 
 Citation metadata is in `CITATION.cff`; replace its author placeholders before release.
 
-## License status
+## License
 
-No license has been selected yet. The `LICENSE` file is a release-blocking placeholder, not a grant of rights. Choose and add the intended code license before making this repository public. Check any institutional or coauthor requirements for code, data, figures, and manuscript text.
+The MIT License in `LICENSE` applies to the software source code and scripts. It does not grant reuse rights for manuscript text, figures, datasets, or other research materials unless a file states otherwise. Confirm coauthor and institutional permissions for those materials before making the repository public.
 
