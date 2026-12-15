@@ -1,0 +1,31 @@
+{
+ "selected": {
+  "RF_S0": {
+   "leaf": 5,
+   "max_features": 0.33,
+   "val_rmse_K": 6.079792813899195,
+   "train_rmse_K": 3.9611873736444845
+  },
+  "XGB_S0": {
+   "depth": 3,
+   "lr": 0.05,
+   "best_iter": 1514,
+   "val_rmse_K": 6.151872701733917,
+   "train_rmse_K": 5.1373663514307975
+  },
+  "RF_S1": {
+   "leaf": 5,
+   "max_features": 0.33,
+   "val_rmse_K": 21.754254467115988,
+   "train_rmse_K": 13.552650740891961
+  },
+  "XGB_S1": {
+   "depth": 5,
+   "lr": 0.1,
+   "best_iter": 564,
+   "val_rmse_K": 22.279868690506103,
+   "train_rmse_K": 11.618655344846648
+  }
+ },
+ "config_hash": "448c4171304e7c05"
+}

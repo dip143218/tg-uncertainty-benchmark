@@ -1,0 +1,9 @@
+{
+ "auc_md_vs_synthetic": 0.9999789592223802,
+ "perm_null_mean": 0.4985924668089141,
+ "perm_null_max": 0.5157390350877193,
+ "n_perm": 20,
+ "n_synthetic": 6000,
+ "n_md_vectors": 1406,
+ "note": "MD vectors from subsets share runs; descriptive only"
+}

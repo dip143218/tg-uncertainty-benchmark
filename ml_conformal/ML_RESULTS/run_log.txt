@@ -1,0 +1,54 @@
+[    3.2s] data dir: /kaggle/input/datasets/morsalinhossain/tg-ml-inputs-v1 ; 8 input files present, hashes match
+[    6.2s] python 3.13.18 ; numpy 2.1.3 ; pandas 2.3.3 ; sklearn 1.6.1 ; scipy 1.16.3 ; xgboost 3.4.1 ; cpus 4 ; tiny=False
+[    6.2s] FROZEN_CONFIG.json written, hash 448c4171304e7c05
+[   19.1s] split train_S0     n= 40000  tau range [0.255, 0.650]  12.8s
+[   21.7s] split val_S0       n=  8000  tau range [0.254, 0.650]  2.6s
+[  229.6s] split cal_S0       n=  8000  tau range [0.254, 0.650]  208.0s
+[  241.5s] split train_S1     n= 40000  tau range [0.030, 0.900]  11.8s
+[  244.0s] split val_S1       n=  8000  tau range [0.032, 0.900]  2.5s
+[  460.1s] split cal_S1       n=  8000  tau range [0.030, 0.900]  216.1s
+[  460.5s] split-key check passed: no data set key shared between train, validation and calibration
+[ 1355.5s] S0 selected: {'RF_S0': {'leaf': 5, 'max_features': 0.33, 'val_rmse_K': 6.079792813899195, 'train_rmse_K': 3.9611873736444845}, 'XGB_S0': {'depth': 3, 'lr': 0.05, 'best_iter': 1514, 'val_rmse_K': 6.151872701733917, 'train_rmse_K': 5.1373663514307975}}
+[ 2185.3s] S1 selected: {'RF_S1': {'leaf': 5, 'max_features': 0.33, 'val_rmse_K': 21.754254467115988, 'train_rmse_K': 13.552650740891961}, 'XGB_S1': {'depth': 5, 'lr': 0.1, 'best_iter': 564, 'val_rmse_K': 22.279868690506103, 'train_rmse_K': 11.618655344846648}}
+[ 2195.6s] models frozen and saved (selected-models hash 8021c48ef6eb64e6); no test split exists yet
+[ 2224.4s] split testA        n=  1600  tau range [0.254, 0.650]  28.8s
+[ 2375.0s] split testB        n=  8000  tau range [0.254, 0.650]  150.6s
+[ 2590.8s] split testC        n=  8000  tau range [0.030, 0.900]  215.8s
+[ 2590.9s] Test A regeneration check: max |stored truth - regenerated truth| = 3.411e-13 K over 6400 rows
+[ 2590.9s] Test A regeneration check: estimates match within 1e-6 K for 0.5458 of 6400 finite pairs (max diff 7.700e-03 K); NaN-pattern mismatches: 0
+[ 2598.6s] intervals built for 64 (test, method) pairs
+[ 2605.5s] metrics_long.csv: 4860 rows
+[ 2609.2s] success RF|S0|C1: (i) False (ii) True min=0.997 (iii) {5: 0.256, 10: 0.423}
+[ 2609.2s] success XGB|S0|C1: (i) False (ii) True min=0.993 (iii) {5: 0.241, 10: 0.328}
+[ 2609.2s] success RF|S1|C1: (i) False (ii) True min=1.000 (iii) {5: 0.021, 10: 0.147}
+[ 2609.2s] success XGB|S1|C1: (i) False (ii) True min=1.000 (iii) {5: -0.219, 10: -0.286}
+[ 3185.0s] LOGO done: 100 rows; lowest held-out coverage (all N) 0.733
+[ 3185.2s] MD curves: flex20 0.0001: 6 runs, flex20 0.0002: 10 runs, flex20 0.0005: 10 runs, flex20 0.001: 10 runs, stiff20 0.0001: 10 runs, stiff20 0.0002: 10 runs, stiff20 0.001: 10 runs
+[ 3203.9s] D3, D5 written
+[ 3270.0s] D1: {'auc_md_vs_synthetic': 0.9999789592223803, 'perm_null_mean': 0.4985924668089141, 'perm_null_max': 0.5157390350877193, 'n_perm': 20, 'n_synthetic': 6000, 'n_md_vectors': 1406, 'note': 'MD vectors from subsets share runs; descriptive only'}
+[ 3271.5s] D4: share of MD vectors outside train_S1 [1%,99%]: slope proxy 0.000, noise score 0.092
+[ 3273.0s] figures written
+[ 3274.9s] DONE. Download /kaggle/working/ML_RESULTS_RETURN.zip (8.0 MB). Models stay in /kaggle/working/frozen_models (not in the ZIP; hashes are in models_manifest.json).
+[ 3470.3s] split testA        n=  1600  tau range [0.254, 0.650]  30.0s
+[ 3624.7s] split testB        n=  8000  tau range [0.254, 0.650]  154.3s
+[ 3846.9s] split testC        n=  8000  tau range [0.030, 0.900]  222.2s
+[ 3846.9s] Test A regeneration check: max |stored truth - regenerated truth| = 3.411e-13 K over 6400 rows
+[ 3847.0s] Test A regeneration check: estimates match within 1e-6 K for 0.5458 of 6400 finite pairs (max diff 7.700e-03 K); NaN-pattern mismatches: 0
+[ 5429.9s] intervals built for 64 (test, method) pairs
+[ 5436.4s] metrics_long.csv: 4860 rows
+[ 5439.7s] success RF|S0|C1: (i) False (ii) True min=0.997 (iii) {5: 0.256, 10: 0.423}
+[ 5439.7s] success XGB|S0|C1: (i) False (ii) True min=0.993 (iii) {5: 0.241, 10: 0.328}
+[ 5439.7s] success RF|S1|C1: (i) False (ii) True min=1.000 (iii) {5: 0.021, 10: 0.147}
+[ 5439.7s] success XGB|S1|C1: (i) False (ii) True min=1.000 (iii) {5: -0.219, 10: -0.286}
+[ 6023.0s] LOGO done: 100 rows; lowest held-out coverage (all N) 0.733
+[ 6595.2s] LOGO done: 100 rows; lowest held-out coverage (all N) 0.733
+[ 7176.3s] LOGO done: 100 rows; lowest held-out coverage (all N) 0.733
+[ 7176.6s] MD curves: flex20 0.0001: 6 runs, flex20 0.0002: 10 runs, flex20 0.0005: 10 runs, flex20 0.001: 10 runs, stiff20 0.0001: 10 runs, stiff20 0.0002: 10 runs, stiff20 0.001: 10 runs
+[ 7195.4s] D3, D5 written
+[ 7261.1s] D1: {'auc_md_vs_synthetic': 0.9999789592223802, 'perm_null_mean': 0.4985924668089141, 'perm_null_max': 0.5157390350877193, 'n_perm': 20, 'n_synthetic': 6000, 'n_md_vectors': 1406, 'note': 'MD vectors from subsets share runs; descriptive only'}
+[ 7262.5s] D4: share of MD vectors outside train_S1 [1%,99%]: slope proxy 0.000, noise score 0.092
+[ 7262.8s] MD curves: flex20 0.0001: 6 runs, flex20 0.0002: 10 runs, flex20 0.0005: 10 runs, flex20 0.001: 10 runs, stiff20 0.0001: 10 runs, stiff20 0.0002: 10 runs, stiff20 0.001: 10 runs
+[ 7281.2s] D3, D5 written
+[ 7346.5s] D1: {'auc_md_vs_synthetic': 0.9999789592223802, 'perm_null_mean': 0.4985924668089141, 'perm_null_max': 0.5157390350877193, 'n_perm': 20, 'n_synthetic': 6000, 'n_md_vectors': 1406, 'note': 'MD vectors from subsets share runs; descriptive only'}
+[ 7347.8s] D4: share of MD vectors outside train_S1 [1%,99%]: slope proxy 0.000, noise score 0.092
+[ 7669.5s] figures written

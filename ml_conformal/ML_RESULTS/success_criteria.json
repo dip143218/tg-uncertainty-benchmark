@@ -1,0 +1,106 @@
+{
+ "RF|S0|C1": {
+  "i_coverage_each_N_in_093_097": false,
+  "testB_coverage_by_N": {
+   "3": 0.999,
+   "5": 0.999,
+   "10": 1.0,
+   "20": 1.0
+  },
+  "ii_min_generator_slice_coverage": 0.9973544973544973,
+  "ii_pass": true,
+  "iii_mae_gain": {
+   "5": {
+    "ml_MAE_K": 2.908761879813068,
+    "best_classical_MAE_K": 3.9121589181974916,
+    "relative_gain": 0.2564816663548868,
+    "pass_10pct": true
+   },
+   "10": {
+    "ml_MAE_K": 1.8971184427053687,
+    "best_classical_MAE_K": 3.287654156211971,
+    "relative_gain": 0.4229568097602988,
+    "pass_10pct": true
+   }
+  },
+  "all_three_pass": false
+ },
+ "XGB|S0|C1": {
+  "i_coverage_each_N_in_093_097": false,
+  "testB_coverage_by_N": {
+   "3": 0.998,
+   "5": 0.9995,
+   "10": 1.0,
+   "20": 1.0
+  },
+  "ii_min_generator_slice_coverage": 0.9929245283018868,
+  "ii_pass": true,
+  "iii_mae_gain": {
+   "5": {
+    "ml_MAE_K": 2.96957109701909,
+    "best_classical_MAE_K": 3.9121589181974916,
+    "relative_gain": 0.24093801936162007,
+    "pass_10pct": true
+   },
+   "10": {
+    "ml_MAE_K": 2.2103649108651306,
+    "best_classical_MAE_K": 3.287654156211971,
+    "relative_gain": 0.32767718079814423,
+    "pass_10pct": true
+   }
+  },
+  "all_three_pass": false
+ },
+ "RF|S1|C1": {
+  "i_coverage_each_N_in_093_097": false,
+  "testB_coverage_by_N": {
+   "3": 1.0,
+   "5": 1.0,
+   "10": 1.0,
+   "20": 1.0
+  },
+  "ii_min_generator_slice_coverage": 1.0,
+  "ii_pass": true,
+  "iii_mae_gain": {
+   "5": {
+    "ml_MAE_K": 3.8288936502229998,
+    "best_classical_MAE_K": 3.9121589181974916,
+    "relative_gain": 0.021283713089256584,
+    "pass_10pct": false
+   },
+   "10": {
+    "ml_MAE_K": 2.8040918768688057,
+    "best_classical_MAE_K": 3.287654156211971,
+    "relative_gain": 0.14708429061173667,
+    "pass_10pct": true
+   }
+  },
+  "all_three_pass": false
+ },
+ "XGB|S1|C1": {
+  "i_coverage_each_N_in_093_097": false,
+  "testB_coverage_by_N": {
+   "3": 1.0,
+   "5": 1.0,
+   "10": 1.0,
+   "20": 1.0
+  },
+  "ii_min_generator_slice_coverage": 1.0,
+  "ii_pass": true,
+  "iii_mae_gain": {
+   "5": {
+    "ml_MAE_K": 4.7690898800223644,
+    "best_classical_MAE_K": 3.9121589181974916,
+    "relative_gain": -0.21904298361675445,
+    "pass_10pct": false
+   },
+   "10": {
+    "ml_MAE_K": 4.227472565176423,
+    "best_classical_MAE_K": 3.287654156211971,
+    "relative_gain": -0.2858629175421872,
+    "pass_10pct": false
+   }
+  },
+  "all_three_pass": false
+ }
+}

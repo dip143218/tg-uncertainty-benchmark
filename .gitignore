@@ -1,0 +1,27 @@
+# Python and Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and editor files
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# Raw and generated simulation data; publish separately as a dataset when appropriate
+optionB_data/
+kg_data/
+kg_data_stiff20/
+*_all_curves*.csv
+all_curves_optionB.csv
+*.joblib
+conformal_state.npz
+
+# Generated output and archives
+_build/
+*.zip
+*.7z
+*.tar
+*.tar.gz

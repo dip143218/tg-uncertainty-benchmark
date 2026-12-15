@@ -1,0 +1,12 @@
+DECISION RULES (fixed before any run; descriptive, no p-values):
+  gap = coverage of the plain-mean toy reference (same N, same reference size) minus the observed coverage, per estimator.
+  'under-coverage transfers' : gap >= 0.10 for at least 3 of 4 estimators at N = 5 AND at N = 10.
+  'does not transfer'        : gap <  0.05 for at least 3 of 4 estimators at N = 5 AND at N = 10.
+  otherwise 'mixed / inconclusive'. Wilson intervals (conservative effective n) are reported, not used in the rule.
+
+  N=3: toy reference 0.728; coverage bilinear_fixed 0.725, changepoint_1 0.765, hyperbolic 0.755, logistic 0.725; gap +0.003, -0.037, -0.027, +0.003
+  N=5: toy reference 0.823; coverage bilinear_fixed 0.795, changepoint_1 0.800, hyperbolic 0.790, logistic 0.790; gap +0.028, +0.023, +0.033, +0.033
+  N=10: toy reference 0.873; coverage bilinear_fixed 0.890, changepoint_1 0.830, hyperbolic 0.900, logistic 0.900; gap -0.017, +0.043, -0.027, -0.027
+
+VERDICT BY THE FROZEN RULE: DOES NOT TRANSFER (descriptive)
+Scope: coverage of each estimator's own large-ensemble Tg on simulated Flex20 curves at rate 1e-3, reduced units, one model; it is not coverage of a true Tg and says nothing about the bias of the estimators or about other models and rates.

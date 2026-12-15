@@ -1,0 +1,35 @@
+item,recomputed,string_in_manuscript,found,source
+RQ1 coverage range N=3,0.6100-0.6800,0.61 to 0.68,True,T1
+RQ1 coverage range N=5,0.7200-0.7875,0.72 to 0.7875,True,T1
+RQ1 coverage range N=10,0.7525-0.8150,0.7525 to 0.815,True,T1
+RQ1 coverage range N=20,0.7750-0.7825,0.775 to 0.7825,True,T1
+RQ1 mean error range,-3.15 to -1.13,−3.15 to −1.13,True,T5
+RQ1 RMSE range N=3,6.26-16.68,,True,T5
+RQ1 RMSE range N=20,4.00-9.19,,True,T5
+RQ1 no-kink N=3,0.656-0.722,0.656 to 0.722,True,T3
+RQ1 no-kink N=5,0.789-0.844,0.789 to 0.844,True,T3
+RQ1 no-kink N=10,0.831-0.889,0.831 to 0.889,True,T3
+RQ1 no-kink N=20,0.858-0.867,0.858 to 0.867,True,T3
+OptionB classical coverage N=3,0.725-0.765,0.725 to 0.765,True,TOB1 (= subset_results_primary/coverage_summary)
+OptionB classical coverage N=5,0.790-0.800,0.790 to 0.800,True,TOB1 (= subset_results_primary/coverage_summary)
+OptionB classical coverage N=10,0.830-0.900,0.830 to 0.900,True,TOB1 (= subset_results_primary/coverage_summary)
+"OptionB all gaps at N=5,10 < 0.05 (max)",0.0431,below 0.05,True,TOB1
+Option B verdict,True,DOES NOT TRANSFER,True,decision.txt
+Test C RF|S1 coverage,"[0.946, 0.951, 0.958, 0.943]","[0.946, 0.951, 0.958, 0.943]",True,TML1
+Test C XGB|S1 coverage,"[0.942, 0.952, 0.955, 0.94]","[0.942, 0.952, 0.955, 0.94]",True,TML1
+Test C RF|S0 coverage,"[0.378, 0.345, 0.294, 0.23]","[0.378, 0.345, 0.294, 0.23]",True,TML1
+Test C XGB|S0 coverage,"[0.408, 0.367, 0.294, 0.222]","[0.408, 0.367, 0.294, 0.222]",True,TML1
+Test A RF|S0 coverage min/max,0.9975-1.0000,0.998 to 1.000,True,TML1
+Test A XGB|S0 coverage min/max,0.9975-1.0000,0.998 to 1.000,True,TML1
+Test B RF|S0 coverage min/max,0.9990-1.0000,0.998 to 1.000,True,TML1
+Test B XGB|S0 coverage min/max,0.9980-1.0000,0.998 to 1.000,True,TML1
+LOGO kink,"{'RF|S0': 0.733, 'XGB|S0': 0.82, 'RF|S1': 0.898, 'XGB|S1': 0.888}",0.733/0.820/0.898/0.888,True,TML3
+"OB-ML all coverage 1.000, Wilson lo 0.9812","1.000, 0.9812",0.9812,True,TOB2
+"OB-ML width ratio to classical (changepoint, hyperbola)","{'S0': {'min': 7.33, 'max': 9.09}, 'S1': {'min': 22.52, 'max': 28.85}}",7.3 to 9.1 (S0); 22.5 to 28.8 (S1),True,"TOB1,TOB2"
+OB-ML S0 offset vs classical refs,"0.086, 0.116",0.09 to 0.12,True,TOB2 + coverage_summary
+OB-ML S1 RF vs refs,"[np.float64(-0.0022), np.float64(0.0035), np.float64(0.0085), np.float64(0.0246)]",0.002–0.009; 0.025 above bilinear,True,TOB2
+OB-ML S1 XGB vs refs,"[np.float64(-0.0159), np.float64(-0.0102), np.float64(-0.0052), np.float64(0.0109)]",within 0.016,True,TOB2
+MAE gain RF|S0|C1 N=5,0.256,,True,TML2
+MAE gain RF|S0|C1 N=10,0.423,,True,TML2
+MAE gain XGB|S0|C1 N=5,0.241,,True,TML2
+MAE gain XGB|S0|C1 N=10,0.328,,True,TML2

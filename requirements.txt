@@ -1,0 +1,9 @@
+# Python dependencies used by the included scripts and notebooks.
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+xgboost
+joblib
+jupyter

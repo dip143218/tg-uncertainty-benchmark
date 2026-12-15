@@ -1,0 +1,181 @@
+{
+ "NS": [
+  3,
+  5,
+  10,
+  20
+ ],
+ "base_seeds": {
+  "cal": 11002,
+  "testA_rq1_coverage": 1,
+  "testB": 11004,
+  "testC": 11005,
+  "train": 11001,
+  "val": 11003
+ },
+ "conformal": "split conformal, score |tau-pred|, Mondrian by N, level 0.95; interval clipped to [0,1]",
+ "deviation_from_plan": "RF grid min_samples_leaf {5,10,20} and 300 trees (plan: {1,3,5}, 500 trees) to keep model files small [Deviation]",
+ "features": "F1: 32-point min-max curve + N + noise score",
+ "grid": {
+  "dTs": [
+   10.0,
+   20.0
+  ],
+  "sigmas": [
+   0.001,
+   0.003,
+   0.008
+  ],
+  "widths": [
+   5.0,
+   15.0,
+   30.0
+  ]
+ },
+ "inputs": {
+  "flex20_kg_rates4_summary.csv": "49a697d9df40dc74",
+  "kg_all_curves_four_rates.csv": "ac2aafb7201bc799",
+  "kg_all_curves_stiff20_three_rates.csv": "fb9fdce2e8985c4c",
+  "kg_rate_analysis.py": "3a2e7aacb12f4c55",
+  "replica_coverage_raw.csv": "ee6454ef1705b8a9",
+  "stiff20_kg_rates4_summary.csv": "36982f16dcdd7347",
+  "tg_benchmark.py": "0ab5d4989463d456",
+  "tg_benchmark_v02.py": "73a202384062c17c"
+ },
+ "levels": [
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  0.95
+ ],
+ "md": {
+  "nbin": 31,
+  "perms": 20,
+  "subsets_per_N": 100
+ },
+ "model_seed": 20261220,
+ "plan": "Phase10_ML_Plan/ML_Research_Plan.md",
+ "rf_grid": {
+  "max_features": [
+   0.33,
+   0.6,
+   1.0
+  ],
+  "min_samples_leaf": [
+   5,
+   10,
+   20
+  ],
+  "n_estimators_final": 300,
+  "n_estimators_search": 200
+ },
+ "rq1_conds": [
+  [
+   "hyperbolic",
+   5.0,
+   0.003,
+   10.0
+  ],
+  [
+   "hyperbolic",
+   30.0,
+   0.003,
+   10.0
+  ],
+  [
+   "logistic",
+   5.0,
+   0.003,
+   10.0
+  ],
+  [
+   "logistic",
+   30.0,
+   0.003,
+   10.0
+  ],
+  [
+   "gompertz",
+   5.0,
+   0.003,
+   10.0
+  ],
+  [
+   "gompertz",
+   30.0,
+   0.003,
+   10.0
+  ],
+  [
+   "kink_curv",
+   5.0,
+   0.003,
+   10.0
+  ],
+  [
+   "kink_curv",
+   30.0,
+   0.003,
+   10.0
+  ],
+  [
+   "relaxation",
+   5.0,
+   0.003,
+   10.0
+  ],
+  [
+   "relaxation",
+   30.0,
+   0.003,
+   10.0
+  ]
+ ],
+ "s0_prior": {
+  "alpha_ratio": "benchmark 0.4",
+  "u": [
+   0.35,
+   0.65
+  ]
+ },
+ "s1_prior": {
+  "alpha_ratio": [
+   0.15,
+   0.85
+  ],
+  "u": [
+   0.1,
+   0.9
+  ]
+ },
+ "sizes_per_N": {
+  "cal": 2000,
+  "testB": 2000,
+  "testC": 2000,
+  "train": 10000,
+  "val": 2000
+ },
+ "success": {
+  "cover_high": 0.97,
+  "cover_low": 0.93,
+  "mae_gain": 0.1,
+  "min_generator_slice": 0.85
+ },
+ "target": "tau = (Tg - Tmin)/TRANGE",
+ "tiny": false,
+ "xgb_grid": {
+  "early_stopping_rounds": 50,
+  "learning_rate": [
+   0.05,
+   0.1
+  ],
+  "max_depth": [
+   3,
+   5
+  ],
+  "max_rounds": 2000,
+  "subsample": 0.8
+ }
+}

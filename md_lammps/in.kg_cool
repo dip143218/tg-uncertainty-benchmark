@@ -1,0 +1,68 @@
+# in.kg_cool - bead-spring (Kremer-Grest-type) polymer melt, cooled at zero pressure.
+# Output: density against temperature (file <out>_rhoT.dat).
+# Reduced (Lennard-Jones) units: sigma = epsilon = bead mass = 1.  Temperatures are in
+# epsilon/kB, NOT in kelvin, so a Tg from this run is not comparable with a Tg in K.
+# Every value below can be overridden on the command line:  lmp -in in.kg_cool -var rate 1.0e-3
+variable datafile index chains.data
+variable out      index run
+variable seed     index 12345
+variable thi      index 1.2
+variable tlo      index 0.2
+variable rate     index 5.0e-4
+variable neq      index 40000
+variable npush    index 5000
+variable kbend    index 0.0
+variable dt       index 0.005
+
+units           lj
+atom_style      angle
+boundary        p p p
+read_data       ${datafile}
+
+special_bonds   fene
+bond_style      fene
+bond_coeff      1 30.0 1.5 1.0 1.0
+angle_style     cosine
+angle_coeff     1 ${kbend}
+
+neighbor        0.4 bin
+neigh_modify    delay 0 every 1 check yes
+timestep        ${dt}
+thermo          5000
+
+# 1. push-off: soft repulsion ramped up, so the random-walk chains lose their overlaps
+pair_style      soft 1.12246
+pair_coeff      * * 0.0 1.12246
+variable        pre equal ramp(1.0,60.0)
+fix             push all adapt 1 pair soft a * * v_pre
+velocity        all create ${thi} ${seed} dist gaussian
+fix             integ all nve/limit 0.1
+fix             therm all langevin ${thi} ${thi} 1.0 ${seed}
+run             ${npush}
+unfix           push
+unfix           integ
+unfix           therm
+
+# 2. real potential: Lennard-Jones with attraction, cut at 2.5 sigma
+pair_style      lj/cut 2.5
+pair_coeff      1 1 1.0 1.0 2.5
+pair_modify     shift yes
+
+# 3. equilibrate the melt at the high temperature: short NVT, then NPT at zero pressure
+velocity        all create ${thi} ${seed} dist gaussian
+fix             eq all nvt temp ${thi} ${thi} 0.5
+run             10000
+unfix           eq
+fix             eq all npt temp ${thi} ${thi} 0.5 iso 0.0 0.0 5.0
+run             ${neq}
+unfix           eq
+
+# 4. cool at zero pressure; density is averaged over 500-step windows
+variable        nsteps equal round((${thi}-${tlo})/(${rate}*${dt}))
+variable        rho equal atoms/vol
+variable        T equal temp
+fix             dens all ave/time 10 50 500 v_T v_rho file ${out}_rhoT.dat
+fix             cool all npt temp ${thi} ${tlo} 0.5 iso 0.0 0.0 5.0
+thermo_style    custom step temp press vol v_rho pe
+run             ${nsteps}
+write_data      ${out}_final.data

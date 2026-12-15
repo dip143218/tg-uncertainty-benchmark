@@ -1,0 +1,48 @@
+python 3.14.10
+platform Windows-11-10.0.26300-SP0
+numpy 2.5.5
+scipy 1.18.1
+pandas 3.1.2
+frozen files: in.kg_cool 42ccc3fa5e6d050f; kg_run.py b67b08af5b9238bc; kg_rate_analysis.py 3a2e7aacb12f4c55; kg_structure_check.py 7ba28db22ccbcdbd; tg_benchmark.py 0ab5d4989463d456
+optionB_design.py aad34decaba6affb; optionB_analyze.py 3750689192af63ab
+R 100; seeds 101-200; exclude_flagged False; smoke False; runtime 40.2 min
+
+DECISION RULES (fixed before any run; descriptive, no p-values):
+  gap = coverage of the plain-mean toy reference (same N, same reference size) minus the observed coverage, per estimator.
+  'under-coverage transfers' : gap >= 0.10 for at least 3 of 4 estimators at N = 5 AND at N = 10.
+  'does not transfer'        : gap <  0.05 for at least 3 of 4 estimators at N = 5 AND at N = 10.
+  otherwise 'mixed / inconclusive'. Wilson intervals (conservative effective n) are reported, not used in the rule.
+
+  N=3: toy reference 0.728; coverage bilinear_fixed 0.725, changepoint_1 0.765, hyperbolic 0.755, logistic 0.725; gap +0.003, -0.037, -0.027, +0.003
+  N=5: toy reference 0.823; coverage bilinear_fixed 0.795, changepoint_1 0.800, hyperbolic 0.790, logistic 0.790; gap +0.028, +0.023, +0.033, +0.033
+  N=10: toy reference 0.873; coverage bilinear_fixed 0.890, changepoint_1 0.830, hyperbolic 0.900, logistic 0.900; gap -0.017, +0.043, -0.027, -0.027
+
+VERDICT BY THE FROZEN RULE: DOES NOT TRANSFER (descriptive)
+Scope: coverage of each estimator's own large-ensemble Tg on simulated Flex20 curves at rate 1e-3, reduced units, one model; it is not coverage of a true Tg and says nothing about the bias of the estimators or about other models and rates.
+
+COVERAGE SUMMARY (primary, then fixed split)
+ design  N      estimator  n_valid  n_invalid  coverage  wilson_lo_conservative  wilson_hi_conservative  toy_plain_mean_coverage  analytic_normal_ideal  gap_toy_minus_observed  ref_above_hi  ref_below_lo  mean_width  mean_diff_test_minus_ref  width_over_4sd_diff
+primary  3 bilinear_fixed      200          0     0.725                  0.5555                  0.8476                   0.7275                 0.9464                  0.0025         0.160         0.115      0.0563                   -0.0022               0.6513
+primary  3  changepoint_1      200          0     0.765                  0.5977                  0.8770                   0.7275                 0.9464                 -0.0375         0.090         0.145      0.0135                    0.0003               0.7079
+primary  3     hyperbolic      200          0     0.755                  0.5870                  0.8698                   0.7275                 0.9464                 -0.0275         0.085         0.160      0.0144                    0.0001               0.7207
+primary  3       logistic      200          0     0.725                  0.5555                  0.8476                   0.7275                 0.9464                  0.0025         0.120         0.155      0.0241                   -0.0006               0.7817
+primary  5 bilinear_fixed      200          0     0.795                  0.5786                  0.9163                   0.8233                 0.9439                  0.0283         0.115         0.090      0.0474                   -0.0005               0.7502
+primary  5  changepoint_1      200          0     0.800                  0.5840                  0.9193                   0.8233                 0.9439                  0.0233         0.075         0.125      0.0121                    0.0002               0.8228
+primary  5     hyperbolic      200          0     0.790                  0.5732                  0.9133                   0.8233                 0.9439                  0.0333         0.090         0.120      0.0128                   -0.0000               0.8267
+primary  5       logistic      200          0     0.790                  0.5732                  0.9133                   0.8233                 0.9439                  0.0333         0.110         0.100      0.0204                   -0.0006               0.8346
+primary 10 bilinear_fixed      200          0     0.890                  0.5846                  0.9790                   0.8731                 0.9370                 -0.0169         0.060         0.050      0.0371                   -0.0001               0.9414
+primary 10  changepoint_1      200          0     0.830                  0.5204                  0.9565                   0.8731                 0.9370                  0.0431         0.070         0.100      0.0092                    0.0000               0.8038
+primary 10     hyperbolic      200          0     0.900                  0.5958                  0.9821                   0.8731                 0.9370                 -0.0269         0.055         0.045      0.0098                   -0.0002               0.8630
+primary 10       logistic      200          0     0.900                  0.5958                  0.9821                   0.8731                 0.9370                 -0.0269         0.045         0.055      0.0153                   -0.0005               0.9390
+  fixed  3 bilinear_fixed      100          0     0.770                  0.5253                  0.9101                   0.7186                 0.9430                 -0.0514         0.110         0.120      0.0569                   -0.0021               0.7196
+  fixed  3  changepoint_1      100          0     0.790                  0.5460                  0.9217                   0.7186                 0.9430                 -0.0714         0.100         0.110      0.0123                   -0.0004               0.7484
+  fixed  3     hyperbolic      100          0     0.790                  0.5460                  0.9217                   0.7186                 0.9430                 -0.0714         0.100         0.110      0.0150                   -0.0009               0.7932
+  fixed  3       logistic      100          0     0.780                  0.5356                  0.9160                   0.7186                 0.9430                 -0.0614         0.140         0.080      0.0253                   -0.0026               0.8452
+  fixed  5 bilinear_fixed      100          0     0.790                  0.4803                  0.9387                   0.8109                 0.9383                  0.0209         0.080         0.130      0.0473                    0.0026               0.8090
+  fixed  5  changepoint_1      100          0     0.930                  0.6309                  0.9904                   0.8109                 0.9383                 -0.1191         0.040         0.030      0.0116                   -0.0001               0.9798
+  fixed  5     hyperbolic      100          0     0.860                  0.5518                  0.9684                   0.8109                 0.9383                 -0.0491         0.120         0.020      0.0135                   -0.0013               0.9705
+  fixed  5       logistic      100          0     0.880                  0.5735                  0.9756                   0.8109                 0.9383                 -0.0691         0.110         0.010      0.0231                   -0.0027               0.9776
+  fixed 10 bilinear_fixed      100          0     0.890                  0.4536                  0.9875                   0.8611                 0.9264                 -0.0289         0.010         0.100      0.0365                    0.0031               0.9432
+  fixed 10  changepoint_1      100          0     0.890                  0.4536                  0.9875                   0.8611                 0.9264                 -0.0289         0.080         0.030      0.0095                   -0.0001               1.0773
+  fixed 10     hyperbolic      100          0     0.910                  0.4724                  0.9913                   0.8611                 0.9264                 -0.0489         0.080         0.010      0.0110                   -0.0006               1.0386
+  fixed 10       logistic      100          0     0.960                  0.5222                  0.9981                   0.8611                 0.9264                 -0.0989         0.030         0.010      0.0158                   -0.0013               1.0426
