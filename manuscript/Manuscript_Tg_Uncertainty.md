@@ -502,7 +502,7 @@ Calibration of the nominal intervals directly on simulated curves with a known r
 
 ## Data and code availability
 
-The code and compact results are maintained in the GitHub repository at https://github.com/dip143218/tg-uncertainty-benchmark (currently private; the versioned public release DOI will be added after Zenodo publication). Software source code and scripts are released under the MIT License. Frozen ML models and conformal state, raw Flex20/Stiff20/Option B curves, and LAMMPS logs are excluded from GitHub and are planned for a separate Zenodo dataset record; its DOI, deposit date and reuse license remain pending. The repository currently includes the returned compact Notebook 2 Option B summary and predictions. See `MISSING_FILES_AND_DECISIONS.md` for remaining author confirmations.
+The code and compact results are available in the public GitHub repository at https://github.com/dip143218/tg-uncertainty-benchmark. The v1.0.0 software release is archived on Zenodo at DOI [10.5281/zenodo.25253335](https://doi.org/10.5281/zenodo.25253335). Software source code and scripts are released under the MIT License. Frozen ML models and conformal state, raw Flex20/Stiff20/Option B curves, and LAMMPS outputs are excluded from GitHub and are being prepared for a separate Zenodo dataset record; its DOI and reuse license are pending. The repository includes the returned compact Notebook 2 Option B summary and predictions. See `MISSING_FILES_AND_DECISIONS.md` for remaining author confirmations.
 
 ## References
 
