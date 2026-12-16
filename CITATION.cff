@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite it. A versioned archival DOI will be added after Zenodo publication."
+message: "If you use this software, please cite version 1.0.0 via DOI 10.5281/zenodo.25253335."
 title: "Tg Uncertainty Benchmark"
 type: software
 version: 1.0.0
@@ -10,3 +10,6 @@ authors:
     affiliation: "Department of Materials and Metallurgical Engineering, Chittagong University of Engineering & Technology, Chattogram, Bangladesh"
     orcid: "https://orcid.org/0009-0000-5224-0696"
 repository-code: "https://github.com/dip143218/tg-uncertainty-benchmark"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25253335"
