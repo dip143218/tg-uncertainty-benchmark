@@ -16,7 +16,9 @@ The manuscript is a draft. It lists Morsalin Hossain Dip, Department of Material
 
 ## Data and code availability
 
-The GitHub repository is currently private. The software is licensed under MIT. After the code release is made public through Zenodo, its versioned DOI will be added here. A separate Zenodo dataset deposit is planned for frozen models, conformal state and raw simulation curves/logs; its DOI and reuse license are pending. These large and raw files are intentionally excluded from GitHub. Do not cite the placeholder DOI text as a published record.
+This public GitHub repository contains the software source, compact results, figures, and manuscript files listed above. The v1.0.0 software release is archived on Zenodo at [10.5281/zenodo.25253335](https://doi.org/10.5281/zenodo.25253335). The MIT License applies to software source code and scripts.
+
+A separate Zenodo dataset deposit is being prepared for the frozen models, conformal state, raw simulation curves, and LAMMPS outputs. That dataset record has not yet been published, so its DOI and reuse license are pending. Large model and raw output files are intentionally excluded from this GitHub repository.
 
 ## Setup
 
@@ -34,7 +36,7 @@ RQ1 scripts provide self-tests and run instructions in the original project READ
 
 ## Citation
 
-Citation metadata is in `CITATION.cff`. The Zenodo DOI will be added after the versioned code record is published.
+Citation metadata is in `CITATION.cff`. Cite the versioned software record with DOI [10.5281/zenodo.25253335](https://doi.org/10.5281/zenodo.25253335).
 
 ## License
 
